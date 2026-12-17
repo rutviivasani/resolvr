@@ -3,9 +3,11 @@
 An end-to-end customer support workspace for a fictional inventory-management SaaS, built to explore what a modern, AI-assisted helpdesk looks like beyond the "Zendesk clone" baseline.
 
 > **Live demo:** _coming soon_
-> **Stack:** React · Vite · TanStack Query · Tailwind · Express · Postgres (Neon) · Gemini 2.0 Flash
+> **Stack:** React · Vite · TanStack Query · Tailwind · Express · Postgres (Neon) · Gemini 3.8 Flash
 
-![screenshot placeholder](docs/screenshot.png)
+![Inbox and conversation view](docs/screenshots/conversation.png)
+
+![Dashboard](docs/screenshots/dashboard.png)
 
 ## Highlights
 
@@ -67,7 +69,7 @@ To re-seed, truncate the tables in Neon (`TRUNCATE agents, customers, conversati
 
 - **Frontend:** React 18, Vite, TanStack Query, React Router, Tailwind CSS
 - **Backend:** Node.js (native `--env-file`, native `fetch`), Express, `pg`
-- **AI:** Google Gemini 2.0 Flash via `streamGenerateContent` (SSE)
+- **AI:** Google Gemini 3.8 Flash via `streamGenerateContent` (SSE)
 - **DB:** Postgres (Neon free tier in production; any Postgres URL locally)
 
 ## Layout

@@ -62,7 +62,7 @@ function Sidebar() {
         {isAdmin && <NavLink to="/settings" className={linkCls}>⚙️ Settings</NavLink>}
       </nav>
       <div className="p-3 border-t border-ink-800 text-xs text-ink-400">
-        Prototype v0 · No AI yet
+        Resolvr · AI-assisted
       </div>
     </aside>
   );
